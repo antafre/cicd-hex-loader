@@ -63,7 +63,7 @@ jobs:
           - os: ubuntu-latest
             artifact: cicd-hex-loader-linux-x64
             extra_ldflags: ""
-          - os: macos-14
+          - os: macos-latest
             artifact: cicd-hex-loader-macos-arm64
             extra_ldflags: ""
           - os: windows-latest
