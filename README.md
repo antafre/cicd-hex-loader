@@ -11,4 +11,8 @@ Hex Loader Go GUI (Fyne) CI/CD with binaries in GitHub Releases (задание 
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 
 ## Реальные запуски Actions
-- Actions: https://github.com/antafre/cicd-hex-loader/actions
+- Успешный run (тег v1.0.0): https://github.com/antafre/cicd-hex-loader/actions/runs/50594338434
+- Все runs: https://github.com/antafre/cicd-hex-loader/actions
+
+## Release
+- v1.0.0: https://github.com/antafre/cicd-hex-loader/releases/tag/v1.0.0
